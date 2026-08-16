@@ -1,0 +1,55 @@
+===== PRUEBA 1 — Cifrado basico (k=3) =====
+$ python3 cesar.py cifrar -k 3 -t "Hola Mundo"
+Krod Pxqgr
+
+===== PRUEBA 2 — Descifrado / reversibilidad (k=3) =====
+$ python3 cesar.py descifrar -k 3 -t "Krod Pxqgr"
+Hola Mundo
+
+===== PRUEBA 3 — Llave fuera de rango (k=29) =====
+$ python3 cesar.py cifrar -k 29 -t "Hola Mundo"
+Krod Pxqgr
+
+===== PRUEBA 4 — Texto con numeros y signos (k=13) =====
+$ python3 cesar.py cifrar -k 13 -t "Universidad EAFIT 2026 - Ciberseguridad!"
+Havirefvqnq RNSVG 2026 - Pvorefrthevqnq!
+$ python3 cesar.py descifrar -k 13 -t "Havirefvqnq RNSVG 2026 - Pvorefrthevqnq!"
+Universidad EAFIT 2026 - Ciberseguridad!
+
+===== PRUEBA 5 — Llave negativa (k=-5) =====
+$ python3 cesar.py cifrar -k -5 -t "Ataque al amanecer"
+Vovlpz vg vhvizxzm
+$ python3 cesar.py descifrar -k -5 -t "Vovlpz vg vhvizxzm"
+Ataque al amanecer
+
+===== PRUEBA EXTRA — Criptoanalisis por fuerza bruta =====
+$ python3 cesar.py fuerzabruta -t "Sh jshcl lz zptwsl"
+
+Texto cifrado: Sh jshcl lz zptwsl
+--------------------------------------------------
+  k =  1 -> Rg irgbk ky yosvrk
+  k =  2 -> Qf hqfaj jx xnruqj
+  k =  3 -> Pe gpezi iw wmqtpi
+  k =  4 -> Od fodyh hv vlpsoh
+  k =  5 -> Nc encxg gu ukorng
+  k =  6 -> Mb dmbwf ft tjnqmf
+  k =  7 -> La clave es simple
+  k =  8 -> Kz bkzud dr rhlokd
+  k =  9 -> Jy ajytc cq qgknjc
+  k = 10 -> Ix zixsb bp pfjmib
+  k = 11 -> Hw yhwra ao oeilha
+  k = 12 -> Gv xgvqz zn ndhkgz
+  k = 13 -> Fu wfupy ym mcgjfy
+  k = 14 -> Et vetox xl lbfiex
+  k = 15 -> Ds udsnw wk kaehdw
+  k = 16 -> Cr tcrmv vj jzdgcv
+  k = 17 -> Bq sbqlu ui iycfbu
+  k = 18 -> Ap rapkt th hxbeat
+  k = 19 -> Zo qzojs sg gwadzs
+  k = 20 -> Yn pynir rf fvzcyr
+  k = 21 -> Xm oxmhq qe euybxq
+  k = 22 -> Wl nwlgp pd dtxawp
+  k = 23 -> Vk mvkfo oc cswzvo
+  k = 24 -> Uj lujen nb brvyun
+  k = 25 -> Ti ktidm ma aquxtm
+--------------------------------------------------
